@@ -46,10 +46,10 @@ w = tf.Variable(0.8, name='weight')
 y = tf.multiply(w, x, name='output')
 
 # ================= Teaching the neuron
-```
+'''
 Below, I am telling the program that the output above (0.8) is incorrect and
 instead should be 0.0.  
-```
+'''
 y_ = tf.constant(0.0, name='correct_value')
 loss = tf.pow(y - y_, 2, name='loss')
 train_step = tf.train.GradientDescentOptimizer(0.025).minimize(loss)
