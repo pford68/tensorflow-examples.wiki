@@ -35,20 +35,21 @@ There is a Java API, but seems to be unstable as of this writing.  Below, we are
 ```
 
 ## HelloWord
+A simple example creating a neuron and teaching it:
 
 ```python
 import tensorflow as tf
 
-'''
-Final version of code from branch simplest-version.
-See that branch for notes.
-'''
-# Creating a simple neuron
-x = tf.constant(1.0, name='input')
-w = tf.Variable(0.8, name='weight')
+# ================= Creating a simple neuron
+x = tf.constant(1.0, name='input')  # Loading data into the default graph.
+w = tf.Variable(0.8, name='weight')  
 y = tf.multiply(w, x, name='output')
 
-# Teaching the neuron
+# ================= Teaching the neuron
+```
+Below, I am telling the program that the output above (0.8) is incorrect and
+instead should be 0.0.  
+```
 y_ = tf.constant(0.0, name='correct_value')
 loss = tf.pow(y - y_, 2, name='loss')
 train_step = tf.train.GradientDescentOptimizer(0.025).minimize(loss)
