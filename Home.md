@@ -57,4 +57,5 @@ for i in range(100):
 ```
 
 ## References
+* https://www.tensorflow.org/install
 * https://js.tensorflow.org/setup/
