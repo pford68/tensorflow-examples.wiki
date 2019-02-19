@@ -1,5 +1,27 @@
 ## Installation
-TBD
+### Python
+1. Install with `pip`:
+   ```
+   pip install tensorflow
+   ```
+1. Import into your program:
+   ```python
+   import tensorflow as tf
+   ```
+
+### JavaScript
+1. Install with NPM or yarn:
+   ```
+   npm install @tensorflow/tfjs
+   ```
+1. Import or `require` the module in your program:
+   ```javascript
+   const tf = require('@tensorflow/tfjs-node');
+   ```
+
+   ```javascript
+   import * as tf from '@tensorflow/tfjs';
+   ```
 
 ## HelloWord
 
@@ -33,3 +55,6 @@ for i in range(100):
     summary_writer.add_summary(sess.run(summaries), i)
     sess.run(train_step)
 ```
+
+## References
+* https://js.tensorflow.org/setup/
