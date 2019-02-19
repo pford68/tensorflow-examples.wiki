@@ -23,6 +23,17 @@
    import * as tf from '@tensorflow/tfjs';
    ```
 
+### Java
+There is a Java API, but seems to be unstable as of this writing.  Below, we are installing it with Maven:
+
+```xml
+<dependency>
+  <groupId>org.tensorflow</groupId>
+  <artifactId>tensorflow</artifactId>
+  <version>1.12.0</version>
+</dependency>
+```
+
 ## HelloWord
 
 ```python
@@ -59,3 +70,4 @@ for i in range(100):
 ## References
 * https://www.tensorflow.org/install
 * https://js.tensorflow.org/setup/
+* https://www.tensorflow.org/install/lang_java
