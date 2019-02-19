@@ -71,3 +71,4 @@ for i in range(100):
 * https://www.tensorflow.org/install
 * https://js.tensorflow.org/setup/
 * https://www.tensorflow.org/install/lang_java
+* https://www.safaribooksonline.com/oriole/hello-tensorflow-oriole
