@@ -31,3 +31,7 @@ docker run -i -t -p 8888:8888 continuumio/anaconda3 /bin/bash -c "/opt/conda/bin
   ValueError: '' does not appear to be an IPv4 or IPv6 address
   ```
   To start, I had to use `0.0.0.0` for the ip address.
+
+## References
+* https://github.com/jupyter/notebook/issues/3946
+* https://hub.docker.com/r/continuumio/anaconda3
